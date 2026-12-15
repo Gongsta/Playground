@@ -1,12 +1,76 @@
 const phrases=[
- ["Tell a friend there’s no need to hurry.","慢慢来","màn man lái","Take your time.","别着急，慢慢来。","Bié zháojí, màn man lái.","No rush. Take your time."],
- ["Tell someone that either choice works for you.","都行","dōu xíng","Either works.","喝茶还是喝咖啡？我都行。","Hē chá háishi hē kāfēi? Wǒ dōu xíng.","Tea or coffee? Either works for me."],
- ["Ask for a moment to think before answering.","让我想想","ràng wǒ xiǎng xiang","Let me think.","周末去哪儿？让我想想。","Zhōumò qù nǎr? Ràng wǒ xiǎng xiang.","Where should we go this weekend? Let me think."],
- ["Say you’re almost at the meeting place.","快到了","kuài dào le","Almost there.","我快到了，你在哪儿？","Wǒ kuài dào le, nǐ zài nǎr?","I’m almost there. Where are you?"],
- ["Catch up with someone after a long time apart.","好久不见","hǎo jiǔ bú jiàn","Long time no see.","好久不见，最近怎么样？","Hǎo jiǔ bú jiàn, zuìjìn zěnmeyàng?","Long time no see. How have you been?"],
- ["Tell a friend to take care of their plans first.","你先忙","nǐ xiān máng","Go ahead and do what you need to do.","你先忙，我们晚点聊。","Nǐ xiān máng, wǒmen wǎndiǎn liáo.","Go ahead. We can talk later."],
- ["Mention that you’re going the same way.","顺路","shùnlù","On the way.","我正好顺路，一起走吧。","Wǒ zhènghǎo shùnlù, yìqǐ zǒu ba.","I’m going that way too. Let’s walk together."],
- ["Respond kindly when someone apologizes.","没事儿","méi shìr","It’s okay.","没事儿，我也刚到。","Méi shìr, wǒ yě gāng dào.","It’s okay. I just got here too."]
+ [
+  "Tease someone: you can’t resist when they act cute.",
+  "招架不住",
+  "zhāojià bu zhù",
+  "Can’t handle it; can’t resist.",
+  "你一撒娇，我就招架不住。",
+  "Nǐ yì sājiāo, wǒ jiù zhāojià bu zhù.",
+  "When you act cute, I can’t resist."
+ ],
+ [
+  "Say you realized only later that you’d already fallen for someone.",
+  "后知后觉",
+  "hòuzhī hòujué",
+  "To realize something only after the fact.",
+  "我有点后知后觉，后来才发现我那时候就喜欢上你了。",
+  "Wǒ yǒudiǎn hòuzhī hòujué, hòulái cái fāxiàn wǒ nà shíhou jiù xǐhuan shàng nǐ le.",
+  "It took me a while to realize I already liked you back then."
+ ],
+ [
+  "Admit that you can’t help smiling when you think of the first date.",
+  "情不自禁",
+  "qíng bù zì jīn",
+  "Unable to hold back a feeling or reaction.",
+  "一想到我们第一次约会，我就情不自禁地笑了。",
+  "Yì xiǎngdào wǒmen dì yī cì yuēhuì, wǒ jiù qíng bù zì jīn de xiào le.",
+  "Thinking about our first date makes me smile without even trying."
+ ],
+ [
+  "Say, playfully and affectionately, that their smile gets you every time.",
+  "拿你没办法",
+  "ná nǐ méi bànfǎ",
+  "What am I going to do with you?",
+  "你一笑，我就拿你没办法。",
+  "Nǐ yí xiào, wǒ jiù ná nǐ méi bànfǎ.",
+  "When you smile, what am I supposed to do with you?"
+ ],
+ [
+  "Describe a remark that stuck with you after you thought it over.",
+  "耐人寻味",
+  "nài rén xún wèi",
+  "Worth mulling over; intriguing.",
+  "她说的那句话乍一听很普通，仔细想想还挺耐人寻味的。",
+  "Tā shuō de nà jù huà zhà yì tīng hěn pǔtōng, zǐxì xiǎngxiang hái tǐng nài rén xún wèi de.",
+  "What she said sounded ordinary at first, but it was pretty thought-provoking."
+ ],
+ [
+  "Say someone quietly did something thoughtful without making a fuss.",
+  "不声不响",
+  "bù shēng bù xiǎng",
+  "Quietly, without drawing attention.",
+  "她不声不响地把我随口提过的东西买好了。",
+  "Tā bù shēng bù xiǎng de bǎ wǒ suíkǒu tíguo de dōngxi mǎihǎo le.",
+  "She quietly bought the thing I’d mentioned in passing."
+ ],
+ [
+  "Tell someone their small gesture made your whole day feel brighter.",
+  "心头一暖",
+  "xīn tóu yì nuǎn",
+  "Feel a sudden warmth in your heart.",
+  "你记得我随口说过的那件事，我当时心头一暖。",
+  "Nǐ jìde wǒ suíkǒu shuōguo de nà jiàn shì, wǒ dāngshí xīn tóu yì nuǎn.",
+  "It warmed my heart that you remembered that thing I said in passing."
+ ],
+ [
+  "Describe a conversation that started awkwardly and gradually found its rhythm.",
+  "渐入佳境",
+  "jiàn rù jiā jìng",
+  "Gradually find one’s stride or get better.",
+  "刚开始还有点放不开，聊着聊着就渐入佳境了。",
+  "Gāng kāishǐ hái yǒudiǎn fàngbukāi, liáozhe liáozhe jiù jiàn rù jiā jìng le.",
+  "I was a little reserved at first, but the conversation really warmed up."
+ ]
 ];
 let idx=((records.at(-1)?.index??-1)+1)%phrases.length;
 function practice(){
