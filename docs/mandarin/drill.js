@@ -1,53 +1,5 @@
 const deck=[
  [
-  "dating",
-  [
-   "Tease someone: you can’t resist when they act cute.",
-   "招架不住",
-   "zhāojià bu zhù",
-   "Can’t handle it; can’t resist.",
-   "你一撒娇，我就招架不住。",
-   "Nǐ yì sājiāo, wǒ jiù zhāojià bu zhù.",
-   "When you act cute, I can’t resist."
-  ]
- ],
- [
-  "dating",
-  [
-   "Say you realized only later that you’d already fallen for someone.",
-   "后知后觉",
-   "hòuzhī hòujué",
-   "To realize something only after the fact.",
-   "我有点后知后觉，后来才发现我那时候就喜欢上你了。",
-   "Wǒ yǒudiǎn hòuzhī hòujué, hòulái cái fāxiàn wǒ nà shíhou jiù xǐhuan shàng nǐ le.",
-   "It took me a while to realize I already liked you back then."
-  ]
- ],
- [
-  "dating",
-  [
-   "Say, playfully and affectionately, that their smile gets you every time.",
-   "拿你没办法",
-   "ná nǐ méi bànfǎ",
-   "What am I going to do with you?",
-   "你一笑，我就拿你没办法。",
-   "Nǐ yí xiào, wǒ jiù ná nǐ méi bànfǎ.",
-   "When you smile, what am I supposed to do with you?"
-  ]
- ],
- [
-  "dating",
-  [
-   "Tell someone their small gesture made your whole day feel brighter.",
-   "心头一暖",
-   "xīn tóu yì nuǎn",
-   "Feel a sudden warmth in your heart.",
-   "你记得我随口说过的那件事，我当时心头一暖。",
-   "Nǐ jìde wǒ suíkǒu shuōguo de nà jiàn shì, wǒ dāngshí xīn tóu yì nuǎn.",
-   "It warmed my heart that you remembered that thing I said in passing."
-  ]
- ],
- [
   "banter",
   [
    "Tease a friend for really committing to a bit.",
@@ -57,6 +9,42 @@ const deck=[
    "我就随口一说，你还真来劲了。",
    "Wǒ jiù suíkǒu yì shuō, nǐ hái zhēn láijìn le.",
    "I just mentioned it in passing, and you really ran with it."
+  ]
+ ],
+ [
+  "story",
+  [
+   "Describe a conversation that started awkwardly and gradually found its rhythm.",
+   "渐入佳境",
+   "jiàn rù jiā jìng",
+   "Gradually find one’s stride or get better.",
+   "刚开始还有点放不开，聊着聊着就渐入佳境了。",
+   "Gāng kāishǐ hái yǒudiǎn fàngbukāi, liáozhe liáozhe jiù jiàn rù jiā jìng le.",
+   "I was a little reserved at first, but the conversation really warmed up."
+  ]
+ ],
+ [
+  "opinion",
+  [
+   "Describe a remark that stuck with you after you thought it over.",
+   "耐人寻味",
+   "nài rén xún wèi",
+   "Worth mulling over; intriguing.",
+   "她说的那句话乍一听很普通，仔细想想还挺耐人寻味的。",
+   "Tā shuō de nà jù huà zhà yì tīng hěn pǔtōng, zǐxì xiǎngxiang hái tǐng nài rén xún wèi de.",
+   "What she said sounded ordinary at first, but it was pretty thought-provoking."
+  ]
+ ],
+ [
+  "dating",
+  [
+   "Tease someone: you can’t resist when they act cute.",
+   "招架不住",
+   "zhāojià bu zhù",
+   "Can’t handle it; can’t resist.",
+   "你一撒娇，我就招架不住。",
+   "Nǐ yì sājiāo, wǒ jiù zhāojià bu zhù.",
+   "When you act cute, I can’t resist."
   ]
  ],
  [
@@ -72,6 +60,42 @@ const deck=[
   ]
  ],
  [
+  "story",
+  [
+   "Say someone quietly did something thoughtful without making a fuss.",
+   "不声不响",
+   "bù shēng bù xiǎng",
+   "Quietly, without drawing attention.",
+   "她不声不响地把我随口提过的东西买好了。",
+   "Tā bù shēng bù xiǎng de bǎ wǒ suíkǒu tíguo de dōngxi mǎihǎo le.",
+   "She quietly bought the thing I’d mentioned in passing."
+  ]
+ ],
+ [
+  "opinion",
+  [
+   "Concede that a criticism isn’t entirely unfair, without agreeing with all of it.",
+   "倒也不无道理",
+   "dào yě bù wú dàolǐ",
+   "It isn’t entirely unreasonable; there is something to it.",
+   "他说得有点重，但倒也不无道理。",
+   "Tā shuō de yǒudiǎn zhòng, dàn dào yě bù wú dàolǐ.",
+   "He put it a bit harshly, but he does have a point."
+  ]
+ ],
+ [
+  "dating",
+  [
+   "Say you realized only later that you’d already fallen for someone.",
+   "后知后觉",
+   "hòuzhī hòujué",
+   "To realize something only after the fact.",
+   "我有点后知后觉，后来才发现我那时候就喜欢上你了。",
+   "Wǒ yǒudiǎn hòuzhī hòujué, hòulái cái fāxiàn wǒ nà shíhou jiù xǐhuan shàng nǐ le.",
+   "It took me a while to realize I already liked you back then."
+  ]
+ ],
+ [
   "banter",
   [
    "Give a friend an understated compliment for making something impressive.",
@@ -81,6 +105,42 @@ const deck=[
    "你自己做的？可以啊，有点东西。",
    "Nǐ zìjǐ zuò de? Kěyǐ a, yǒudiǎn dōngxi.",
    "You made that yourself? Okay, that’s actually pretty impressive."
+  ]
+ ],
+ [
+  "story",
+  [
+   "Describe a noisy group that suddenly went completely silent.",
+   "鸦雀无声",
+   "yā què wú shēng",
+   "Completely silent; not a sound.",
+   "他一开口，刚才还闹哄哄的屋子一下子鸦雀无声。",
+   "Tā yì kāikǒu, gāngcái hái nàohōnghōng de wūzi yíxiàzi yā què wú shēng.",
+   "The noisy room went completely silent as soon as he spoke."
+  ]
+ ],
+ [
+  "opinion",
+  [
+   "Say an idea sounds good in theory but would be hard to pull off.",
+   "说起来容易，做起来难",
+   "shuō qǐlái róngyì, zuò qǐlái nán",
+   "Easier said than done.",
+   "每天只看半小时手机？那是说起来容易，做起来难。",
+   "Měitiān zhǐ kàn bàn xiǎoshí shǒujī? Nà shì shuō qǐlái róngyì, zuò qǐlái nán.",
+   "Only half an hour on your phone daily? Easier said than done."
+  ]
+ ],
+ [
+  "dating",
+  [
+   "Say, playfully and affectionately, that their smile gets you every time.",
+   "拿你没办法",
+   "ná nǐ méi bànfǎ",
+   "What am I going to do with you?",
+   "你一笑，我就拿你没办法。",
+   "Nǐ yí xiào, wǒ jiù ná nǐ méi bànfǎ.",
+   "When you smile, what am I supposed to do with you?"
   ]
  ],
  [
@@ -98,42 +158,6 @@ const deck=[
  [
   "story",
   [
-   "Describe a conversation that started awkwardly and gradually found its rhythm.",
-   "渐入佳境",
-   "jiàn rù jiā jìng",
-   "Gradually find one’s stride or get better.",
-   "刚开始还有点放不开，聊着聊着就渐入佳境了。",
-   "Gāng kāishǐ hái yǒudiǎn fàngbukāi, liáozhe liáozhe jiù jiàn rù jiā jìng le.",
-   "I was a little reserved at first, but the conversation really warmed up."
-  ]
- ],
- [
-  "story",
-  [
-   "Say someone quietly did something thoughtful without making a fuss.",
-   "不声不响",
-   "bù shēng bù xiǎng",
-   "Quietly, without drawing attention.",
-   "她不声不响地把我随口提过的东西买好了。",
-   "Tā bù shēng bù xiǎng de bǎ wǒ suíkǒu tíguo de dōngxi mǎihǎo le.",
-   "She quietly bought the thing I’d mentioned in passing."
-  ]
- ],
- [
-  "story",
-  [
-   "Describe a noisy group that suddenly went completely silent.",
-   "鸦雀无声",
-   "yā què wú shēng",
-   "Completely silent; not a sound.",
-   "他一开口，刚才还闹哄哄的屋子一下子鸦雀无声。",
-   "Tā yì kāikǒu, gāngcái hái nàohōnghōng de wūzi yíxiàzi yā què wú shēng.",
-   "The noisy room went completely silent as soon as he spoke."
-  ]
- ],
- [
-  "story",
-  [
    "Tell the part of the story where you thought you’d run out of options, and then things turned around.",
    "柳暗花明",
    "liǔ àn huā míng",
@@ -146,42 +170,6 @@ const deck=[
  [
   "opinion",
   [
-   "Describe a remark that stuck with you after you thought it over.",
-   "耐人寻味",
-   "nài rén xún wèi",
-   "Worth mulling over; intriguing.",
-   "她说的那句话乍一听很普通，仔细想想还挺耐人寻味的。",
-   "Tā shuō de nà jù huà zhà yì tīng hěn pǔtōng, zǐxì xiǎngxiang hái tǐng nài rén xún wèi de.",
-   "What she said sounded ordinary at first, but it was pretty thought-provoking."
-  ]
- ],
- [
-  "opinion",
-  [
-   "Concede that a criticism isn’t entirely unfair, without agreeing with all of it.",
-   "倒也不无道理",
-   "dào yě bù wú dàolǐ",
-   "It isn’t entirely unreasonable; there is something to it.",
-   "他说得有点重，但倒也不无道理。",
-   "Tā shuō de yǒudiǎn zhòng, dàn dào yě bù wú dàolǐ.",
-   "He put it a bit harshly, but he does have a point."
-  ]
- ],
- [
-  "opinion",
-  [
-   "Say an idea sounds good in theory but would be hard to pull off.",
-   "说起来容易，做起来难",
-   "shuō qǐlái róngyì, zuò qǐlái nán",
-   "Easier said than done.",
-   "每天只看半小时手机？那是说起来容易，做起来难。",
-   "Měitiān zhǐ kàn bàn xiǎoshí shǒujī? Nà shì shuō qǐlái róngyì, zuò qǐlái nán.",
-   "Only half an hour on your phone daily? Easier said than done."
-  ]
- ],
- [
-  "opinion",
-  [
    "Push back on someone judging a decision with the benefit of hindsight.",
    "马后炮",
    "mǎ hòu pào",
@@ -189,6 +177,18 @@ const deck=[
    "现在说这个有点马后炮，当时谁知道会这样？",
    "Xiànzài shuō zhège yǒudiǎn mǎ hòu pào, dāngshí shéi zhīdào huì zhèyàng?",
    "That’s a bit easy to say now. Who knew it’d turn out like this?"
+  ]
+ ],
+ [
+  "dating",
+  [
+   "Tell someone their small gesture made your whole day feel brighter.",
+   "心头一暖",
+   "xīn tóu yì nuǎn",
+   "Feel a sudden warmth in your heart.",
+   "你记得我随口说过的那件事，我当时心头一暖。",
+   "Nǐ jìde wǒ suíkǒu shuōguo de nà jiàn shì, wǒ dāngshí xīn tóu yì nuǎn.",
+   "It warmed my heart that you remembered that thing I said in passing."
   ]
  ]
 ];
